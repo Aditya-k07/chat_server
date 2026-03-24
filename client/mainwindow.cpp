@@ -50,6 +50,20 @@ MainWindow::~MainWindow()
 
 void MainWindow::setupUI()
 {
+    // Force light theme colors so text is always visible
+    setStyleSheet(
+        "QWidget { background-color: #ffffff; color: #000000; }"
+        "QLineEdit { background-color: #ffffff; color: #000000; border: 1px solid #cccccc; padding: 4px; }"
+        "QTextEdit { background-color: #ffffff; color: #000000; }"
+        "QPushButton { background-color: #e0e0e0; color: #000000; border: 1px solid #aaaaaa; padding: 6px 12px; }"
+        "QPushButton:hover { background-color: #d0d0d0; }"
+        "QPushButton:disabled { background-color: #f0f0f0; color: #999999; }"
+        "QListWidget { background-color: #ffffff; color: #000000; }"
+        "QLabel { color: #000000; }"
+        "QStatusBar { background-color: #f0f0f0; color: #000000; }"
+        "QMenuBar { background-color: #f0f0f0; color: #000000; }"
+    );
+
     QWidget* centralWidget = new QWidget(this);
     setCentralWidget(centralWidget);
     

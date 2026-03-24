@@ -68,7 +68,6 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(chat_client
         MANUAL_FINALIZATION
         ${CLIENT_SOURCES}
-        main.cpp
     )
 else()
     add_executable(chat_client

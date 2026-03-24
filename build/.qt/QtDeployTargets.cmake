@@ -1,0 +1,6 @@
+set(__QT_DEPLOY_TARGET_chat_server_FILE E:/qt_tut/chat_server/build/chat_server.exe)
+set(__QT_DEPLOY_TARGET_chat_server_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_chat_server_RUNTIME_DLLS D:/Setups/qt/6.10.1/mingw_64/bin/Qt6Network.dll;D:/Setups/qt/6.10.1/mingw_64/bin/Qt6Core.dll)
+set(__QT_DEPLOY_TARGET_chat_client_FILE E:/qt_tut/chat_server/build/chat_client.exe)
+set(__QT_DEPLOY_TARGET_chat_client_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_chat_client_RUNTIME_DLLS D:/Setups/qt/6.10.1/mingw_64/bin/Qt6Network.dll;D:/Setups/qt/6.10.1/mingw_64/bin/Qt6Widgets.dll;D:/Setups/qt/6.10.1/mingw_64/bin/Qt6Gui.dll;D:/Setups/qt/6.10.1/mingw_64/bin/Qt6Core.dll)

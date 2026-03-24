@@ -1,0 +1,9 @@
+=== Qt Chat Server ===
+Server running on port 5000
+Commands:
+  stats    - Show server statistics
+  rooms    - List all rooms
+  users    - List all connected users
+  quit     - Stop server and exit
+
+Server is running. Press Ctrl+C to stop.

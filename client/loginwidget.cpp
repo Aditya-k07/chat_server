@@ -7,6 +7,14 @@ LoginWidget::LoginWidget(QWidget *parent)
     : QWidget(parent)
     , m_client(new ChatClient(this))
 {
+    // Force light theme colors so text is always visible
+    setStyleSheet(
+        "QWidget { background-color: #ffffff; color: #000000; }"
+        "QLineEdit { background-color: #ffffff; color: #000000; border: 1px solid #cccccc; padding: 4px; }"
+        "QPushButton { background-color: #e0e0e0; color: #000000; border: 1px solid #aaaaaa; padding: 6px 12px; }"
+        "QPushButton:hover { background-color: #d0d0d0; }"
+        "QLabel { color: #000000; }"
+    );
 
     // Create UI elements programmatically since we don't have a .ui file yet
     QVBoxLayout* mainLayout = new QVBoxLayout(this);
